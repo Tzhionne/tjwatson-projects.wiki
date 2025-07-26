@@ -1,4 +1,4 @@
-### Want to learn how to automate your LinkedIn posts — completely free?
+# Want to learn how to automate your LinkedIn posts — completely free?
 
 
 ***
@@ -17,7 +17,8 @@ Here’s exactly how I did it (and how you can too):
 
 
 
-✅ Step 1: Create a Free Account on [Make.com](https://www.make.com/)
+## ✅ Step 1: Create a Free Account on [Make.com](https://www.make.com/)
+
 Make.com (formerly Integromat) is a powerful no-code automation platform. You’ll use it to build a workflow that fetches content, creates a post using AI, and publishes it to LinkedIn.
 
 
@@ -29,7 +30,8 @@ Make.com (formerly Integromat) is a powerful no-code automation platform. You’
 
 
 
-✅ Step 2: Create a New Scenario
+## ✅ Step 2: Create a New Scenario
+
 Once logged into Make, click “Scenarios” in the left sidebar, then select “Create a new scenario.” This is where you’ll build your automation.
 
 <img width="1427" height="261" alt="image" src="https://github.com/user-attachments/assets/84133518-f8dd-407f-870e-b2863f0e1eeb" />
@@ -38,7 +40,8 @@ Once logged into Make, click “Scenarios” in the left sidebar, then select �
 ***
 
 
-✅ Step 3: Add an RSS Feed Module
+## ✅ Step 3: Add an RSS Feed Module
+
 Click the + sign in the scenario to add your first module.
 Search for “RSS” and select “Watch RSS Feed Items.”
 
@@ -50,7 +53,8 @@ This module will monitor content from websites or blogs related to your niche.
 ***
 
 
-✅ Step 4: Find a Relevant RSS Feed
+## ✅ Step 4: Find a Relevant RSS Feed
+
 Open Google and search for RSS feeds in your topic area. For example:
 
 “Product Management RSS feeds site:feedspot.com”
@@ -63,7 +67,8 @@ I used FeedSpot to find an RSS feed that curates articles I want to repurpose fo
 ***
 
 
-✅ Step 5: Paste the RSS Feed into Make
+## ✅ Step 5: Paste the RSS Feed into Make
+
 Back in Make.com, paste the RSS Feed URL into the URL field of your RSS module.
 Set “Maximum number of returned items” to 1 (to avoid overload), and click Save.
 
@@ -73,7 +78,8 @@ Set “Maximum number of returned items” to 1 (to avoid overload), and click S
 ***
 
 
-✅ Step 6: Sign Up for a Free Account at [Levity.ai](https://next.levity.ai/account/login?redirectUrl=%2Fflows)
+## ✅ Step 6: Sign Up for a Free Account at [Levity.ai](https://next.levity.ai/account/login?redirectUrl=%2Fflows)
+
 Levity is an AI platform that lets you build no-code AI models (they call them AI Blocks). You’ll use it to generate high-quality LinkedIn post content from the RSS article titles.
 
 <img width="741" height="787" alt="image" src="https://github.com/user-attachments/assets/173178c6-a26c-4dee-a6a2-e63b4a9778f6" />
@@ -82,7 +88,8 @@ Levity is an AI platform that lets you build no-code AI models (they call them A
 ***
 
 
-✅ Step 7: Create an AI Block in Levity
+## ✅ Step 7: Create an AI Block in Levity
+
 In your Levity dashboard, go to AI Blocks → Create New AI Block.
 
 Choose “Generate” as the type
@@ -96,7 +103,8 @@ Name it something like “LinkedIn Post Generator”
 
 
 
-✅ Step 8: Train Your AI Block
+## ✅ Step 8: Train Your AI Block
+
 Give your AI Block detailed instructions on how you want it to write posts.
 This is where you can be creative. Include things like:
 
@@ -116,7 +124,8 @@ Example prompt:
 ***
 
 
-✅ Step 9: Return to Make.com and Add a Levity Module
+## ✅ Step 9: Return to Make.com and Add a Levity Module
+
 Click the + sign after your RSS module, then search for Levity.
 Choose “Generate a Text” and connect your Levity account.
 
@@ -126,7 +135,8 @@ Choose “Generate a Text” and connect your Levity account.
 ***
 
 
-✅ Step 10: Connect Your AI Block
+## ✅ Step 10: Connect Your AI Block
+
 Select the LinkedIn Post AI Block you created.
 
 For input, map the Title from the RSS feed.
@@ -141,7 +151,8 @@ This lets Levity take the RSS title and generate a LinkedIn-ready post from it.
 ***
 
 
-✅ Step 11: Add a LinkedIn Posting Module
+## ✅ Step 11: Add a LinkedIn Posting Module
+
 Click the + sign again and search for LinkedIn.
 Choose “Create a User Text Post.”
 
@@ -153,7 +164,8 @@ Choose “Create a User Text Post.”
 
 
 
-✅ Step 12: Authenticate Your LinkedIn Account
+## ✅ Step 12: Authenticate Your LinkedIn Account
+
 Make sure you're signed in to LinkedIn and grant Make.com the necessary permissions.
 (You might have to update your LinkedIn settings to allow access.)
 
@@ -163,7 +175,8 @@ Make sure you're signed in to LinkedIn and grant Make.com the necessary permissi
 ***
 
 
-✅ Step 13: Map the AI-Generated Content
+## ✅ Step 13: Map the AI-Generated Content
+
 In the Content field of the LinkedIn module, select the Generated Text from the Levity block (usually labeled something like 53: Generated).
 
 <img width="841" height="277" alt="image" src="https://github.com/user-attachments/assets/29ad748a-90d1-4cb8-9e64-53e6a0eb0c23" />
@@ -172,7 +185,8 @@ In the Content field of the LinkedIn module, select the Generated Text from the 
 ***
 
 
-✅ Step 14: Set Visibility and Distribution
+## ✅ Step 14: Set Visibility and Distribution
+
 Choose whether your post should be public, connections only, or private.
 Configure any other settings you'd like, then click Save.
 
@@ -182,7 +196,8 @@ Configure any other settings you'd like, then click Save.
 ***
 
 
-✅ Step 15: Test Your Workflow
+## ✅ Step 15: Test Your Workflow
+
 Hit the Play button (bottom left corner) to test your scenario.
 Then check your LinkedIn profile to make sure the post went live and looks good.
 
@@ -194,4 +209,4 @@ If everything works, turn your scenario ON and set a schedule (e.g., run daily o
 ***
 
 
-### 🎉 You're Done! You’ve just built a fully automated LinkedIn posting system — with zero coding and zero cost.
+# 🎉 You're Done! You’ve just built a fully automated LinkedIn posting system — with zero coding and zero cost.
