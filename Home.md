@@ -1,7 +1,11 @@
 # Welcome to TJ Watson's Project Page!!!
 
 
-### This page will provide you with the tools and resources to support you in your career development.
+
+
+### This page offers tools and resources to boost your career growth.
+
+
 
 
 ***
